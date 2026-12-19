@@ -1,6 +1,6 @@
 # Kospi volatility: the premium, the forecast, and a pre-open sheet
 
-**Live page:** https://oliviazhen.github.io/kospivol/
+**Live page:** https://oliviazhen.github.io/Mako/
 
 Do KOSPI 200 options price volatility correctly, and can a desk see trouble coming
 before the Korean open? This project measures the volatility risk premium in Kospi
